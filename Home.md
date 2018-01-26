@@ -1,4 +1,24 @@
-Welcome to the idaSpring2018 wiki!
-This is where you will be able to post links to your homework assignments. I promise it will be more fun than facebook.Week 
+Welcome to the Intro to Digital Animation Spring 2018 wiki!
+This is where you will be able to post links to your homework assignments and be able to see your classmates work. 
 
 ### Week 1 – February 1
+Share: Post a link to any animation you enjoy and a few sentences why. 
+[Professor Leopold](
+Mohammed Kawser
+Hannah
+Natasha
+Amali
+Xiu Ming
+Aaron
+Eryca
+Danis
+Cherly
+Gonzalo
+Christina
+Taras
+Radiya
+Alvin
+Thamare
+Kevin
+Alejandra
+Jieyun
