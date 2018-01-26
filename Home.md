@@ -14,7 +14,7 @@ Post a link to your self portrait.
   * Cherly
   * Gonzalo
 
-  *Professor Leopold - [Prof Leopold] !(http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
+  *Professor Leopold - ![](http://introanimation.oldobjectsnewideas.com/wp-content/uploads/2018/01/reb.jpg)
    
   * Christina
   * Taras
