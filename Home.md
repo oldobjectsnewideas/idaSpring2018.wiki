@@ -3,7 +3,7 @@
 
 ### 
 Post a link to your self portrait. 
-  * Mohammed Kawser![](http://magazine.art21.org/wp-content/uploads/2011/04/Leopold-e1303749904379.jpg)
+  * Mohammed Kawser
   * Hannah
   * Natasha
   * Amali
