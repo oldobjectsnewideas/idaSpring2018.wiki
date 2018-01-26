@@ -1,5 +1,6 @@
 Welcome to the Intro to Digital Animation Spring 2018 wiki!
 This is where you will be able to post links to your homework assignments and be able to see your classmates work. 
+When you edit this page - you are using [mark down](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). 
 
 ### Week 1 – February 1
 Share: Post a link to any animation you enjoy and a few sentences why. 
