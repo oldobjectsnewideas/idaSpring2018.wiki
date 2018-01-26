@@ -13,7 +13,7 @@ Share: Post a link to any animation you enjoy and a few sentences why.
   * Danis
   * Cherly
   * Gonzalo
-  * [Professor Leopold]("http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101") 
+  * [Professor Leopold](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101) 
   * Christina
   * Taras
   * Radiya
